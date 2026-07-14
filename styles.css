@@ -1,0 +1,151 @@
+/* general styling --------------------------------------------- */
+
+/* general font styling */
+* {
+    font-family: "Arial", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:200;
+}
+
+/* manually fixes font weight for bold text */
+b {
+    font-weight: 800;
+}
+
+/* general link styling */
+a {
+    color:steelblue;
+    text-decoration: none;
+}
+
+/* style for subheadings */
+.subheading {
+    color: rgb(0,118,118);
+}
+
+/* colours text */
+.colour-teal {
+    color: rgb(0,118,118);
+    font-weight: 600;
+}
+
+
+/* */
+h2 {
+    font-size: larger;
+    font-weight: 400;
+}
+
+
+/* navigation menu --------------------------------------------- */
+
+/* overall navigation menu */
+.nav {
+  margin: 20px 0px;
+  padding: px;
+  width: 100%;
+  background-color: white;
+  position: relative;
+  height: auto;
+  overflow: auto;
+  
+}
+
+/* name header, on left */
+.nav h1 {
+    color:rgb(0, 118, 118);
+    float: left;
+    margin-left: 2.5%;
+}
+
+/* puts all navigation links together on the right */
+.nav .links {
+    margin: 15px 0px;
+    float: right;
+}
+
+/* nav link styling */
+.nav a {
+  display: block;
+  background-color: white;
+  color: black;
+  padding: 16px;
+  text-decoration: none;
+  float: left;
+  font-size: larger;
+}
+
+/* current page link */
+.nav a.active {
+  text-decoration: underline;
+  text-decoration-color: rgb(0, 118, 118);
+  text-decoration-thickness: 5px;
+}
+
+/* links on mouse-over */
+.nav a:hover:not(.active) {
+  text-decoration: underline;
+  text-decoration-color: rgb(48, 156,156);
+  text-decoration-thickness: 4px;
+}
+
+/* content styling -----------------------------*/
+
+/* overall content */
+div.content {
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1px 16px;
+  height: auto;
+  text-align: left;
+  max-width: 1000px;
+}
+
+/* content left of profile photo */
+.bio {
+    display: block;
+    width: 50%;
+    float: left;
+}
+
+/* profile photo */
+.profile-photo {
+    display: block;
+    width: 40%;
+    float: right;
+    padding: 0% 5%
+}
+
+.talk-title {
+    margin-bottom: 6px;
+}
+
+/* variable screen width styling ---------------------*/
+
+/* displays vertically on screens that are <=600px */
+@media screen and (max-width: 600px) {
+    .nav .links {
+        float: none;
+    }
+    .nav h1 {
+        float: none;
+        text-align: center;
+    }
+    .nav a {
+    text-align: center;
+    float: none;
+
+    }
+
+    .bio {
+        float: none;
+        width: 100%;
+    }
+
+    .profile-photo {
+        float: none;
+        width:90%;
+        padding: 5%;
+    }
+}
+
